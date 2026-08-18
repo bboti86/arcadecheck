@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Joystick Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,70 L74,70 L80,85 L28,85 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M30,82 L78,82 L78,85 L30,85 Z" />
+    <!-- Stick -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,45 L56,45 L56,70 L52,70 Z" />
+    <!-- Ball Top -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M54,45m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- Highlight on ball -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M50,38m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <!-- Checkmark (Audit Symbol) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M75,35 L82,42 L95,25 L98,28 L82,48 L72,38 Z" />
+</vector>
